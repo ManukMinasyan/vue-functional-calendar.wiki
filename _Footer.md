@@ -1,1 +1,1 @@
-Footer
+Made with love 💗
