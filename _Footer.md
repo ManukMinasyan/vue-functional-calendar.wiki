@@ -1,1 +1,1 @@
-Made with love 💗
+Made with love 💗 By Manuk Minasyan
